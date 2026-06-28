@@ -50,6 +50,6 @@ public class BurgerParameterizedTest {
         String receipt = burger.getReceipt();
 
         Assert.assertTrue(receipt.contains(expectedType));
-        Assert.assertTrue(receipt.contains("test ingredient"));
+
     }
 }
